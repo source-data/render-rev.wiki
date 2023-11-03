@@ -74,4 +74,15 @@ As a Reviewer, I want to easily link to the list of reviews I wrote so that I ca
 
 As a Reviewer, I want to download the list of reviews I wrote so that I can include it in an application.
 
-Note: these user stories might better be supported by services like ORCID or Publons. There might be a case to integrate ORCID/Publons registered reviews, but this extends beyond direct visualiztion/interaction for this project.
+Note: these user stories might better be supported by services like ORCID or Publons. There might be a case to integrate ORCID/Publons registered reviews, but this extends beyond direct visualization/interaction for this project.
+
+### Funder/Hiring committee
+
+As a funder, I want to access the content of reviews claimed in an applicant's CV so that I can check their existence and quality.
+
+As a funder, I want to obtain a summary of the frequency of the peer review activity of an applicant so that I can take this into account in the evaluation.
+
+As a funder, I want to know which platforms/journal have used an applicant as a reviewer with which frequency so that that I can take this into account in the evaluation.
+
+Note: a key difficulty that is not captured in this is the issue of reviewer confidentiality. 
+ 
