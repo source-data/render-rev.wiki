@@ -14,7 +14,7 @@ Emphasis is on Readers.
 - Editor
 - Funder/Hiring committee
 
-## Stories:
+## Stories
 
 ### Author-side
 
