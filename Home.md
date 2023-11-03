@@ -1,1 +1,1 @@
-- [user stories](wiki/User-stories): 
+A list of user stories is available on this [[page|User stories]]. Note that not all of them were implemented.
